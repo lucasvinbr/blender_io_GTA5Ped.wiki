@@ -1,4 +1,4 @@
-This is a sample workflow that can be used to add a ped to GTA5 using this plugin, **OpenIV **and **CodeWalker**.
+This is a sample workflow that can be used to add a ped to GTA5 using this plugin, **OpenIV** and **CodeWalker**.
 
 - Using OpenIV, export a base ped's .ydd into openFormats; you should get .odd, .odr, .skel and .mesh files
 - Make a copy of the whole exported directory and .odd file
