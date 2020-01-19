@@ -7,6 +7,7 @@ This is a sample workflow that can be used to add a ped to GTA5 using this plugi
   - Transferring weights from the base ped to your model works fine; you'll just have to make small fixes afterwards
   - Some bones have a Rot bone "inside" them, like the thigh, that may have to be rotated as well for proper deforming
 - Following the nomenclature used by GTA5 meshes, export your ped's mesh(es) with this plugin's export .mesh option
+   - In the export menu, pick the appropriate VertexDeclaration for your mesh (read their tooltips for more info!)
 - The .mesh must be tweaked according to your .odr (which you can edit manually):
   - This plugin separates the .mesh Geometries by material, assigning a ShaderIndex counting from 0 onwards; however, the ShaderIndex should be checked against the .odr's Shaders list and the Geometry's VertexDeclaration, and modified accordingly
     - Example: .odr declares two shaders, first ped.sps and then ped_default.sps, and we have two meshes: a _high.mesh with a single Geometry, using VertexDeclaration S12D0183F, and a _low.mesh also with a single Geometry, but using VertexDeclaration SBED48839. Both .mesh Geometries have ShaderIndex 0 (that will be the result from this plugin's export actually).
