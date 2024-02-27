@@ -3,6 +3,7 @@ This is a sample workflow that can be used to add a ped to GTA5 using this plugi
 - Using OpenIV, export a base ped's .ydd into openFormats; you should get .odd, .odr, .skel and .mesh files
 - Make a copy of the whole exported directory and .odd file
 - Using this plugin, import the .odd into Blender; you get rigged meshes of all levels of detail used by the base ped
+  - Is the rig messed up? Like, leg bones moving the head and other bones not moving anything at all? Try exporting the model's .yft file. You should get a .skel file. Replace the .skel obtained from the .ydd with this one, and try importing the .odd again
 - Add the model you want to import into GTA5 to the scene and rig it to the skeleton used by the base ped
   - Transferring weights from the base ped to your model works fine; you'll just have to make small fixes afterwards
   - Some bones have a Rot bone "inside" them, like the thigh, that may have to be rotated as well for proper deforming
